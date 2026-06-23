@@ -1,0 +1,16 @@
+/* Checkout theme scope — map --checkout-* to host theme tokens */
+.shopsynq-checkout {
+  --background: var(--checkout-background, var(--background, #fff));
+  --card: var(--checkout-card, var(--card, #fff));
+  --foreground: var(--checkout-foreground, var(--foreground, #111));
+  --card-foreground: var(--checkout-foreground, var(--card-foreground, #111));
+  --muted-foreground: var(--checkout-muted-foreground, var(--muted-foreground, #666));
+  --border: var(--checkout-border, var(--border, #e5e5e5));
+  --primary: var(--checkout-primary, var(--primary, #007aff));
+  --primary-foreground: var(--checkout-primary-foreground, var(--primary-foreground, #fff));
+  --destructive: var(--checkout-destructive, var(--destructive, #ef4444));
+  --input: var(--checkout-border, var(--input, #e5e5e5));
+  --ring: var(--checkout-primary, var(--ring, #007aff));
+  --accent: var(--checkout-accent, var(--accent, #f5f5f5));
+  --secondary: var(--checkout-secondary, var(--secondary, #f5f5f5));
+}

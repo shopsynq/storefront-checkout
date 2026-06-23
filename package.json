@@ -1,0 +1,66 @@
+{
+  "name": "@shopsynq/storefront-checkout",
+  "version": "0.1.0",
+  "description": "Shared checkout UI for ShopSynq storefronts",
+  "author": "ShopSynq",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles/checkout.css"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup && mkdir -p dist/styles && cp src/styles/checkout.css dist/styles/checkout.css",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "shopsynq",
+    "ecommerce",
+    "storefront",
+    "checkout",
+    "react"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shopsynq/storefront-checkout.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shopsynq/storefront-checkout/issues"
+  },
+  "homepage": "https://github.com/shopsynq/storefront-checkout#readme",
+  "peerDependencies": {
+    "@shopsynq/storefront-sdk": ">=0.2.3",
+    "@tanstack/react-query": ">=5.0.0",
+    "@hookform/resolvers": ">=3.0.0",
+    "lucide-react": ">=0.400.0",
+    "react": ">=18.0.0",
+    "react-hook-form": ">=7.0.0",
+    "sonner": ">=1.0.0",
+    "zod": ">=3.0.0"
+  },
+  "devDependencies": {
+    "@hookform/resolvers": "^3.9.0",
+    "@shopsynq/storefront-sdk": "^0.2.3",
+    "@tanstack/react-query": "^5.0.0",
+    "@types/react": "^18.3.0",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-hook-form": "^7.54.0",
+    "sonner": "^1.7.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "zod": "^3.24.0"
+  },
+  "sideEffects": ["**/*.css"]
+}
