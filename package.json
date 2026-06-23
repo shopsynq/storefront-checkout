@@ -21,7 +21,8 @@
     "build": "tsup && mkdir -p dist/styles && cp src/styles/checkout.css dist/styles/checkout.css",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "prepare": "npm run build"
   },
   "keywords": [
     "shopsynq",
